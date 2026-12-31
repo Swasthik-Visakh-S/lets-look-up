@@ -7,7 +7,11 @@ Slides for a public astronomy talk in Shivamogga (ಶಿವಮೊಗ್ಗ), Kar
 - Computer: arrow keys or space to move, `F` for full screen, `B` for music, `V` to play a video again, `M` to stop the moving background.
 - Phone: swipe left and right, and hold the phone sideways.
 
-Everything is in one file, `index.html` (16 MB). "Tonight" on the slides means 8 January 2027, seen from Shivamogga.
+On [slide 30](https://swasthik-visakh-s.github.io/lets-look-up/#30), click or tap a preview to play it full screen. Click the animation to return to the three previews after the TNG50 simulation or the neutron star animation. Clicking the gamma-ray burst takes you to slide 31.
+
+For the same sequence in order, click the background between animations, use the arrow keys, or swipe. If the browser blocks autoplay, click the play icon.
+
+Everything is in one file, `index.html` (21 MB). "Tonight" on the slides means 8 January 2027, seen from Shivamogga.
 
 ## Pictures, videos and music
 
@@ -32,7 +36,7 @@ These belong to the people named here and on the slides. They keep their own lic
 | 26 | Wilhelm Röntgen, 1895 (public domain) |
 | 27 | Hunster/Torres997, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), from NRAO, NASA, ESA and Fermi images |
 | 28, 29 | NASA/SDO; NASA, ESA/Hubble; ESO; EHT Collaboration; ESO/L. Calçada |
-| 30 | Tumlinson, Peeples and Werk (2017), [Annual Review of Astronomy and Astrophysics 55, 389](https://arxiv.org/abs/1709.09180); NASA/Dana Berry; NASA Goddard |
+| 30 | Tumlinson, Peeples and Werk (2017), [Annual Review of Astronomy and Astrophysics 55, 389](https://arxiv.org/abs/1709.09180). CGM video by D. Nelson, [TNG Collaboration](https://www.tng-project.org/media/), excerpt from the [TNG50 g2 gas visualization](https://www.tng-project.org/movies/tng/tng50_single_galaxy_formation_g2_1080p_clean_gas.mp4) (00:06–00:30), resized and encoded as WebM. Other animations by NASA/Dana Berry and NASA Goddard. |
 | 31 | Spasimir Pilev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changed: flashes softened |
 | 32 | LEE and HG731GZ, via Stellarium |
 
