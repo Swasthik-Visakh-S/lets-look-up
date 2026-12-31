@@ -7,7 +7,7 @@ Slides for a public astronomy talk in Shivamogga (ಶಿವಮೊಗ್ಗ), Kar
 - Computer: arrow keys or space to move, `F` for full screen, `B` for music, `V` to play a video again, `M` to stop the moving background.
 - Phone: swipe left and right, and hold the phone sideways.
 
-On [slide 30](https://swasthik-visakh-s.github.io/lets-look-up/#30), click or tap a preview to play it full screen. Click the animation to return to the three previews after the TNG50 simulation or the neutron star animation. Clicking the gamma-ray burst takes you to slide 31.
+On [slide 30](https://swasthik-visakh-s.github.io/lets-look-up/#30), click or tap a preview to zoom in until it fills the slide. The CGM drawing fades into the TNG50 simulation once the zoom finishes. Click again to zoom back out to the drawing. The neutron star and gamma-ray burst animations zoom in and out the same way. After the gamma-ray burst zooms out, the talk continues to slide 31.
 
 For the same sequence in order, click the background between animations, use the arrow keys, or swipe. If the browser blocks autoplay, click the play icon.
 
