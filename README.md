@@ -11,6 +11,8 @@ On [slide 30](https://swasthik-visakh-s.github.io/lets-look-up/#30), click or ta
 
 For the same sequence in order, click the background between animations, use the arrow keys, or swipe. If the browser blocks autoplay, click the play icon.
 
+On [slide 33](https://swasthik-visakh-s.github.io/lets-look-up/#33), scan the QR code for [all Stellarium versions](https://stellarium.com/products/), or select a platform to open its download page. The web link opens the sky map directly.
+
 Everything is in one file, `index.html` (21 MB). "Tonight" on the slides means 8 January 2027, seen from Shivamogga.
 
 ## Pictures, videos and music
@@ -39,6 +41,7 @@ These belong to the people named here and on the slides. They keep their own lic
 | 30 | Tumlinson, Peeples and Werk (2017), [Annual Review of Astronomy and Astrophysics 55, 389](https://arxiv.org/abs/1709.09180). CGM video by D. Nelson, [TNG Collaboration](https://www.tng-project.org/media/), excerpt from the [TNG50 g2 gas visualization](https://www.tng-project.org/movies/tng/tng50_single_galaxy_formation_g2_1080p_clean_gas.mp4) (00:06–00:30), resized and encoded as WebM. Other animations by NASA/Dana Berry and NASA Goddard. |
 | 31 | Spasimir Pilev, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Changed: flashes softened |
 | 32 | LEE and HG731GZ, via Stellarium |
+| 33 | Platform icons from [Font Awesome Free 6.7.2](https://fontawesome.com/) by Fonticons, Inc. ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), displayed in the slide’s text color |
 
 Sky views: Stellarium star data. Milky Way: ESO/S. Brunier. Earth: NASA. Kannada star names: Poornaprajna Amateur Astronomers' Club, Udupi.
 
